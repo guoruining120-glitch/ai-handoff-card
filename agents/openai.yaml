@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 项目交接卡"
+  short_description: "换对话前保留最新边界、验证证据与下一步，接手时检查文件版本"
+  default_prompt: "请用 $ai-handoff-card 整理一页交接卡，保留已撤回的要求和证据，标出下一步与通过条件。"
